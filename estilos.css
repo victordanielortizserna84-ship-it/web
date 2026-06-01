@@ -1,0 +1,53 @@
+div{
+display: flex;    
+flex-direction: row;
+background: #970fd6;    
+border-radius: 2%;
+box-shadow:5px 5px 10px  #ffffff 10;
+padding: 2px;
+
+}
+
+h1{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-family: cursive;
+}
+
+img{
+    width: 80px;
+}
+.imgtitulo{
+    padding: 15px;
+}
+
+.titulo{
+    text-align: center;
+    padding-left: 35%;
+    padding-right: 35%;
+}
+
+.menu{
+background-color: rgb(255, 255, 255);
+}
+
+.menu a{
+text-decoration: none;
+color: rgba(0, 0, 0, 0.741);
+display: block;
+padding: 10px;
+margin: 5px;
+
+}
+
+.menu ul{
+    list-style: none;
+}
+
+.menu{
+    position: relative;
+}
+
+.menu ul li a:hover{
+    background-color: rgb(207, 14, 255);
+}
